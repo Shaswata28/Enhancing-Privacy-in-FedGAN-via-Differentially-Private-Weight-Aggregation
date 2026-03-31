@@ -119,3 +119,7 @@ _Note: Training the CIFAR-10 models takes approximately 5.5 hours per run on an 
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
+
+## License
+
+[MIT](LICENSE) © 2026 Shaswata Das
