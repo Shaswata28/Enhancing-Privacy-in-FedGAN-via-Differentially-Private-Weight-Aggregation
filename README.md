@@ -36,8 +36,6 @@ The primary finding of this thesis is that the architecture successfully absorbs
 Because the Generator networks are highly optimized, the pre-trained weights (`.pth` files) are lightweight (<10MB) and included directly in this repository for instant evaluation.
 
 ```
-text
-📦 THESIS ANTU
  ┣ 📂 models/                      # Pre-trained Generator Weights
  ┃ ┣ 📜 cifar_baseline.pth
  ┃ ┣ 📜 cifar_private.pth
